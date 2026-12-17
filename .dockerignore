@@ -1,0 +1,25 @@
+# Dependencies and build artifacts
+node_modules
+dist
+server.js
+
+# Environment and secret files (never bake secrets into images)
+.env
+.env.local
+.env.*.local
+
+# Version control and OS metadata
+.git
+.gitignore
+.DS_Store
+Thumbs.db
+
+# Local data and logs
+data/
+*.log
+npm-debug.log*
+
+# Editor and documentation caches
+.vscode
+.idea
+*.swp

@@ -1,0 +1,6 @@
+{
+  "name": "HarborStack",
+  "description": "Containerized full-stack application with Docker, Docker Compose, PostgreSQL integration, and interactive multi-service workbench.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
